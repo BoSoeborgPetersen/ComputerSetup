@@ -71,7 +71,7 @@ winget uninstall MicrosoftTeams_8wekyb3d8bbwe
 ### TODO
 # Install all fonts in https://github.com/ryanoasis/nerd-fonts/releases/download/v2.1.0/CascadiaCode.zip
 # Windows Terminal: Create link to settings.json in OneDrive
-New-Item -ItemType SymbolicLink -Path "settings.json" -Target "c:\Users\bo soborg\OneDrive - 3Shape A S\Laptop_Backup\windows-terminal-settings.json" # Work
+New-Item -ItemType SymbolicLink -Path "settings.json" -Target "c:\Git\ComputerSetup\windows-terminal-settings.json"
 ### Try out
 # Krew (k8s plugin manager)
 ### NEW
