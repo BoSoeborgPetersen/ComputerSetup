@@ -1,5 +1,10 @@
+[filter "lfs"]
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
 [user]
-	email = bo.soborg.petersen@3shape.com
 	name = Bo Søborg Petersen
+	email = bo.soborg.petersen@3shape.com
 [core]
 	longpaths = true
