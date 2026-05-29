@@ -56,6 +56,7 @@ winget install -e --name 'AVG AntiVirus Free' --accept-package-agreements # Priv
 # Install PowerShell modules
 Install-Module -Name posh-git
 Install-Module -Name Terminal-Icons -Repository PSGallery
+Install-Module PSMenu -Scope CurrentUser
 # Remove preinstalled Windows things
 winget uninstall Microsoft.GamingApp_8wekyb3d8bbwe
 winget uninstall Microsoft.XboxApp_8wekyb3d8bbwe
