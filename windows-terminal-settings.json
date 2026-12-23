@@ -118,7 +118,7 @@
                 "tabColor": "#FF9100"
             },
             {
-                "backgroundImage": "%USERPROFILE%/OneDrive - 3Shape A S/Pictures/Icon/Icons/Azure_Cloud_Shell_256.png",
+                "backgroundImage": "%USERPROFILE%/OneDrive - 3Shape A S/Pictures/Icons/Azure_Cloud_Shell_256.png",
                 "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
                 "hidden": false,
                 "icon": "C:/Users/bo soborg/OneDrive - 3Shape A S/Pictures/Icons/Azure_Cloud_Shell_256.png",
@@ -127,7 +127,7 @@
                 "tabColor": "#007FFF"
             },
             {
-                "backgroundImage": "%USERPROFILE%/OneDrive - 3Shape A S/Pictures/Icon/Icons/Ubuntu_Icon_256.png",
+                "backgroundImage": "%USERPROFILE%/OneDrive - 3Shape A S/Pictures/Icons/Ubuntu_Icon_256.png",
                 "guid": "{c6eaf9f4-32a7-5fdc-b5cf-066e8a4b1e40}",
                 "icon": "C:/Users/bo soborg/OneDrive - 3Shape A S/Pictures/Icons/Ubuntu_Icon_256.png",
                 "name": "Ubuntu-18.04",

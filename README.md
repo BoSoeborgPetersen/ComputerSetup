@@ -9,7 +9,6 @@ Personal Windows setup: install script, shell profile, terminal settings and ico
 | `bsobo.omp.json` | Oh My Posh theme, loaded by the profile | `~\bsobo.omp.json` |
 | `windows-terminal-settings.json` | Windows Terminal settings | Windows Terminal's `settings.json` |
 | `.gitconfig` | Git user and core settings | `~\.gitconfig` |
-| `winfetch.ps1` | Copy of [winfetch](https://github.com/lptstr/winfetch) 2.5.1 (system info) | Anywhere on `PATH` |
 | `Icons/` | Icons and background images for terminal profiles | `Pictures\Icons` in OneDrive |
 
 ## Notes

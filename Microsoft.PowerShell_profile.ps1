@@ -2,7 +2,7 @@
 Set-Location C:\git
 
 # Oh My Posh
-oh-my-posh --init --shell pwsh --config ~\bsobo.omp.json | Invoke-Expression
+oh-my-posh init pwsh --config ~\bsobo.omp.json | Invoke-Expression
 Import-Module posh-git
 Import-Module Terminal-Icons
 
